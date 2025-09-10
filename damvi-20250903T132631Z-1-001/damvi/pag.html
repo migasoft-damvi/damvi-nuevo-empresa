@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAMVI - Visibilidad para Emprendimientos y Artesanos</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.iife.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #6B46C1 0%, #3182CE 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <span class="text-indigo-600 font-bold text-2xl">DAMVI</span>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="#servicios" class="text-gray-900 hover:text-indigo-600 px-3 py-2 text-sm font-medium">Servicios</a>
+                    <a href="#emprendedores" class="text-gray-900 hover:text-indigo-600 px-3 py-2 text-sm font-medium">Para Emprendedores</a>
+                    <a href="#artesanos" class="text-gray-900 hover:text-indigo-600 px-3 py-2 text-sm font-medium">Para Artesanos</a>
+                    <a href="#inversores" class="text-gray-900 hover:text-indigo-600 px-3 py-2 text-sm font-medium">Inversores</a>
+                    <a href="#contacto" class="text-gray-900 hover:text-indigo-600 px-3 py-2 text-sm font-medium">Contacto</a>
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-button">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Mobile menu -->
+        <div class="hidden md:hidden" id="mobile-menu">
+            <div class="pt-2 pb-3 space-y-1">
+                <a href="#servicios" class="block px-3 py-2 text-base font-medium text-gray-900 hover:text-indigo-600 hover:bg-gray-50">Servicios</a>
+                <a href="#emprendedores" class="block px-3 py-2 text-base font-medium text-gray-900 hover:text-indigo-600 hover:bg-gray-50">Para Emprendedores</a>
+                <a href="#artesanos" class="block px-3 py-2 text-base font-medium text-gray-900 hover:text-indigo-600 hover:bg-gray-50">Para Artesanos</a>
+                <a href="#inversores" class="block px-3 py-2 text-base font-medium text-gray-900 hover:text-indigo-600 hover:bg-gray-50">Inversores</a>
+                <a href="#contacto" class="block px-3 py-2 text-base font-medium text-gray-900 hover:text-indigo-600 hover:bg-gray-50">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">Impulsa tu emprendimiento con DAMVI</h1>
+                    <p class="text-xl mb-8">Conectamos artesanos y emprendedores con las herramientas y el apoyo necesario para hacer crecer sus negocios.</p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="#contacto" class="bg-white text-indigo-600 hover:bg-gray-100 px-6 py-3 rounded-lg font-medium text-center transition-all">Contactar</a>
+                        <a href="#servicios" class="border-2 border-white text-white hover:bg-white hover:text-indigo-600 px-6 py-3 rounded-lg font-medium text-center transition-all">Nuestros Servicios</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Emprendedores trabajando" class="rounded-lg shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Nuestros Servicios</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Ofrecemos soluciones integrales para dar visibilidad a tu negocio</p>
+            </div>
+           
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition-all card-hover" data-aos="fade-up" data-aos-delay="100">
+                    <div class="p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-indigo-100 p-3 rounded-full">
+                                <i data-feather="bar-chart-2" class="text-indigo-600 w-6 h-6"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Seguimiento y Análisis</h3>
+                        <p class="text-gray-600">Monitoreamos el crecimiento de tu negocio con métricas clave y análisis detallados.</p>
+                    </div>
+                </div>
+               
+                <!-- Card 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition-all card-hover" data-aos="fade-up" data-aos-delay="200">
+                    <div class="p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-blue-100 p-3 rounded-full">
+                                <i data-feather="users" class="text-blue-600 w-6 h-6"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Consultoría Personalizada</h3>
+                        <p class="text-gray-600">Asesoramiento experto adaptado a las necesidades específicas de tu emprendimiento.</p>
+                    </div>
+                </div>
+               
+                <!-- Card 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition-all card-hover" data-aos="fade-up" data-aos-delay="300">
+                    <div class="p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-purple-100 p-3 rounded-full">
+                                <i data-feather="monitor" class="text-purple-600 w-6 h-6"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Apoyo Virtual</h3>
+                        <p class="text-gray-600">Plataformas digitales y herramientas en línea para gestionar tu negocio desde cualquier lugar.</p>
+                    </div>
+                </div>
+               
+                <!-- Card 4 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition-all card-hover" data-aos="fade-up" data-aos-delay="100">
+                    <div class="p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-green-100 p-3 rounded-full">
+                                <i data-feather="trending-up" class="text-green-600 w-6 h-6"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Publicidad Digital</h3>
+                        <p class="text-gray-600">Campañas de marketing digital efectivas para aumentar tu visibilidad y ventas.</p>
+                    </div>
+                </div>
+               
+                <!-- Card 5 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition-all card-hover" data-aos="fade-up" data-aos-delay="200">
+                    <div class="p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-yellow-100 p-3 rounded-full">
+                                <i data-feather="dollar-sign" class="text-yellow-600 w-6 h-6"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Conexión con Inversores</h3>
+                        <p class="text-gray-600">Acceso a una red de inversionistas interesados en apoyar proyectos prometedores.</p>
+                    </div>
+                </div>
+               
+                <!-- Card 6 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition-all card-hover" data-aos="fade-up" data-aos-delay="300">
+                    <div class="p-8">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-red-100 p-3 rounded-full">
+                                <i data-feather="award" class="text-red-600 w-6 h-6"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Certificación de Calidad</h3>
+                        <p class="text-gray-600">Sellos de calidad que validan el valor de tus productos ante los consumidores.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Emprendedores Section -->
+    <section id="emprendedores" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:space-x-12">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Emprendedores trabajando" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Para Emprendedores</h2>
+                    <p class="text-gray-600 mb-6">En DAMVI entendemos los desafíos de iniciar y hacer crecer un negocio. Por eso ofrecemos:</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Estrategias de visibilidad en redes sociales y medios digitales</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Capacitaciones en marketing digital y ventas</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Acceso a ferias y eventos comerciales</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Asesoría legal y financiera básica</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Red de contactos con otros emprendedores</span>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="mt-8 inline-block bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-lg font-medium transition-all">Quiero más información</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Artesanos Section -->
+    <section id="artesanos" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:space-x-12">
+                <div class="md:w-1/2 mb-10 md:mb-0 order-2" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1604176354202-3d4e1f721059?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Artesano trabajando" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2 order-1" data-aos="fade-right">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Para Artesanos</h2>
+                    <p class="text-gray-600 mb-6">Valoramos el trabajo artesanal y te ayudamos a darle la visibilidad que merece:</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Plataforma de venta online para productos artesanales</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Fotografía profesional de tus productos</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Capacitación en técnicas de venta y atención al cliente</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Participación en ferias y eventos especializados</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Certificación de autenticidad artesanal</span>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="mt-8 inline-block bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-lg font-medium transition-all">Quiero más información</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Inversores Section -->
+    <section id="inversores" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Para Inversores</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Conectamos tu capital con proyectos prometedores y con impacto social</p>
+            </div>
+           
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-indigo-50 rounded-xl p-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-indigo-600 mb-4">
+                        <i data-feather="briefcase" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Oportunidades de Inversión</h3>
+                    <p class="text-gray-700">Acceso exclusivo a emprendimientos con alto potencial de crecimiento y retorno.</p>
+                </div>
+               
+                <div class="bg-blue-50 rounded-xl p-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="bar-chart" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Análisis de Proyectos</h3>
+                    <p class="text-gray-700">Evaluaciones detalladas de viabilidad, mercado y proyecciones financieras.</p>
+                </div>
+               
+                <div class="bg-purple-50 rounded-xl p-8" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-purple-600 mb-4">
+                        <i data-feather="heart" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Impacto Social</h3>
+                    <p class="text-gray-700">Invierte en proyectos que generan empleo y desarrollo en comunidades.</p>
+                </div>
+            </div>
+           
+            <div class="mt-12 text-center" data-aos="fade-up">
+                <a href="#contacto" class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-4 rounded-lg font-medium text-lg transition-all">Quiero conocer oportunidades</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Testimonios Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Historias de Éxito</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Lo que dicen emprendedores y artesanos que han trabajado con nosotros</p>
+            </div>
+           
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-6">"Gracias a DAMVI pude llevar mi taller de cerámica al siguiente nivel. Ahora vendo en línea y he participado en ferias internacionales."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="María González" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold text-gray-900">María González</h4>
+                            <p class="text-gray-600">Ceramista Artesanal</p>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="bg-white p-8 rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-6">"La asesoría en marketing digital que recibí multiplicó mis ventas por 5 en solo 3 meses. No sabía lo que estaba perdiendo."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/44.jpg" alt="Carlos Mendoza" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Carlos Mendoza</h4>
+                            <p class="text-gray-600">Dueño de Cafetería</p>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="bg-white p-8 rounded-xl shadow-md" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-6">"Como inversionista, DAMVI me ha permitido encontrar proyectos auténticos con gran potencial. Excelente filtro y análisis."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Laura Jiménez" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Laura Jiménez</h4>
+                            <p class="text-gray-600">Inversionista Ángel</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="py-20 bg-indigo-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h2 class="text-3xl font-bold mb-6">Contáctanos</h2>
+                    <p class="text-xl mb-8">¿Listo para llevar tu emprendimiento al siguiente nivel? Escríbenos y te responderemos en menos de 24 horas.</p>
+                   
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i data-feather="mail" class="mr-4 mt-1"></i>
+                            <span>contacto@damvi.com</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="phone" class="mr-4 mt-1"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="map-pin" class="mr-4 mt-1"></i>
+                            <span>Av. Principal 123, Ciudad, País</span>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <form class="bg-white rounded-xl shadow-xl p-8 text-gray-800">
+                        <div class="mb-6">
+                            <label for="nombre" class="block text-gray-700 font-medium mb-2">Nombre</label>
+                            <input type="text" id="nombre" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                        </div>
+                       
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Correo Electrónico</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                        </div>
+                       
+                        <div class="mb-6">
+                            <label for="servicio" class="block text-gray-700 font-medium mb-2">Servicio de Interés</label>
+                            <select id="servicio" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                                <option>Selecciona una opción</option>
+                                <option>Seguimiento y Análisis</option>
+                                <option>Consultoría Personalizada</option>
+                                <option>Apoyo Virtual</option>
+                                <option>Publicidad Digital</option>
+                                <option>Conexión con Inversores</option>
+                                <option>Certificación de Calidad</option>
+                            </select>
+                        </div>
+                       
+                        <div class="mb-6">
+                            <label for="mensaje" class="block text-gray-700 font-medium mb-2">Mensaje</label>
+                            <textarea id="mensaje" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+                        </div>
+                       
+                        <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-3 px-6 rounded-lg transition-all">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="mb-8 md:mb-0">
+                    <h3 class="text-xl font-bold mb-4">DAMVI</h3>
+                    <p class="text-gray-400">Impulsando emprendimientos y artesanos hacia el éxito.</p>
+                </div>
+               
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Servicios</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Seguimiento</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Consultoría</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Apoyo Virtual</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Publicidad</a></li>
+                    </ul>
+                </div>
+               
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Enlaces</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Eventos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Preguntas Frecuentes</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+               
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Redes Sociales</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i data-feather="linkedin" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+           
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2023 DAMVI. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+               
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+               
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                   
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+    <script>AOS.init();</script>
+    <script>const { animate } = anime;</script>
+    <script>feather.replace();</script>
+</body>
+</html>
+
+
